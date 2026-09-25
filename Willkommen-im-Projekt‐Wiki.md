@@ -1,5 +1,3 @@
-# 🌟 Willkommen im Projekt-Wiki
-
 ### Projekt & Anleitung
 * **[Installationsanleitung](Installation)**  
 * **[Test User Doku](TestUser)**  
