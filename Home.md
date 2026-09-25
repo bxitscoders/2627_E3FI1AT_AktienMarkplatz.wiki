@@ -1,7 +1,7 @@
 
 Retrospektiven Dokumente
 
-[Retrospektive Sprint 1](Sprint 1.md)
+[Retrospektive Sprint 1](SprintOne.md)
 
 Projekt Dokumentation
 
