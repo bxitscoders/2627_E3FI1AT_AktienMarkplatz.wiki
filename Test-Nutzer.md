@@ -2,7 +2,7 @@
 BN: Berg@Admin
 PW: BergAdmin
 
-## Berg User 
+## Admin User 
 BN: chef@firmaAdmin.de
 PW: SicheresPasswort123
 
