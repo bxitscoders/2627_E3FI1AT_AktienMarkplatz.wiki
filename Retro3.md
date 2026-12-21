@@ -16,7 +16,7 @@
 
 **Notizen der Gruppe:**
 - **Schwierige Aufwandschätzung:** Zeitbedarf oft unterschätzt, am Ende Zeitdruck.
-- **Projekt nicht ganz fertig:** Einzelne Features blieben offen (z. B. Aktienverlauf speichern oder Kollektion-Tab).
+- **Projekt nicht ganz fertig:** Einzelne Features blieben offen (z. B. Aktienverlauf speichern).
 
 **Das wollen wir verbessern:**
 - **Realistischere Planung:** Aufgaben kleiner zuschneiden und Zeitpuffer einbauen.
