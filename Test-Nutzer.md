@@ -1,15 +1,12 @@
-## Berg User 
-BN: Berg@Admin
-PW: BergAdmin
-
-## Admin User 
-BN: chef@firmaAdmin.de
+## Berg User (Admin)
+BN: Berg@Admin.de
 PW: SicheresPasswort123
 
-## Globaler Admin User 
-BN: admin@aktienmarkplatz.de
-PW: Admin123!
+## Admin User 
+BN: Levin@Admin.de
+PW: SicheresPasswort123
+
 
 ## Levin User 
-BN: Levin@Admin
-PW: Test123
+BN: Levin@User.de
+PW: SicheresPasswort123
